@@ -1,0 +1,2 @@
+- if we use parent and a fucntion akshay is rehe noth at same time in div = root then the paresnt will replace the akhshay ( not render , only replace)
+- order of the links and statments matters
