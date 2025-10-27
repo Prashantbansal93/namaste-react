@@ -1,9 +1,14 @@
 // it will cretae a heading (elemtn) , it will have three parameters
     // basically syntax of react
 
+import  React from "react";
+import ReactDOM from "react-dom/client";
+
+
+
 const parent =  React.createElement("div" , { id : "parent"} , [
 React.createElement("div" , { id : "child" } , [
-    React.createElement("h1" , {} , "im an h1 tag"),
+    React.createElement("h1" , {} , "im an murli wala"),
     React.createElement("h1" , {} , "im an h1 tag"),
 ]),
 React.createElement("div" , { id : "child2" } , [
